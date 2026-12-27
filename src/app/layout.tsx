@@ -17,7 +17,7 @@ const geistMono = Geist_Mono({
 
 const title = "Peer-to-peer Tic Tac Toe | Purdue Hackers WebRTC workshop";
 const description =
-  "Start or join a two-player Tic Tac Toe game in your browser. Explore the Next.js and WebRTC code from the Purdue Hackers peer-to-peer games workshop.";
+  "Play Tic Tac Toe in two browsers. This two-player game uses WebRTC and Next.js for the Purdue Hackers workshop on peer-to-peer games.";
 const url = "https://tictactoe.purduehackers.com/";
 
 export const metadata: Metadata = {
