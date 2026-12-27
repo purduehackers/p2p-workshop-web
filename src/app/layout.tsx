@@ -15,10 +15,16 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const title = "Peer-to-peer Tic Tac Toe | Purdue Hackers WebRTC workshop";
+const description =
+  "Play Tic Tac Toe in two browsers. This two-player game uses WebRTC and Next.js for the Purdue Hackers workshop on peer-to-peer games.";
+const url = "https://tictactoe.purduehackers.com/";
+
 export const metadata: Metadata = {
-  title: "Tic Tac Toe by Purdue Hackers!",
-  description:
-    "Peer-to-peer Tic Tac Toe game built with Next.js and WebRTC for a Purdue Hackers Workshop!",
+  title,
+  description,
+  alternates: { canonical: url },
+  openGraph: { title, description, url, type: "website", siteName: "Purdue Hackers" },
 };
 
 export default function RootLayout({
